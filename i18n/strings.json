@@ -1,0 +1,638 @@
+{
+  "005c46162e4b": {
+    "cs": "|cffcc99ff[potyčka] svolána|r",
+    "en": "|cffcc99ff[skirmish] raised|r"
+  },
+  "019b3e1223a2": {
+    "cs": "Kupecká karavana",
+    "en": "Merchant Caravan"
+  },
+  "01fa54bfbaca": {
+    "cs": "Náhodná událost?",
+    "en": "Roll a random event?"
+  },
+  "022b2758ce4d": {
+    "cs": ", kapitán družiny",
+    "en": ", warband captain"
+  },
+  "06966c702baf": {
+    "cs": "Taurení družina",
+    "en": "Tauren warband"
+  },
+  "07e1e09ea8cf": {
+    "cs": "|cffcc99ffTábor je rozbit a jeho lid se rozprchá.|r",
+    "en": "|cffcc99ffA camp is broken, and its people scatter.|r"
+  },
+  "08589b6e61ac": {
+    "cs": "Dračí hnízdo",
+    "en": "Dragon Roost"
+  },
+  "0981af135850": {
+    "cs": "Draenejské útočiště",
+    "en": "Draenei Refuge"
+  },
+  "0c74b461e8c0": {
+    "cs": "|cffcc99ffMelee Events smí ovládat jen hostitel.|r",
+    "en": "|cffcc99ffOnly the host may control Melee Events.|r"
+  },
+  "10812674c426": {
+    "cs": "|cffcc99ff[events] hlídací pes: čtyři kola bez události - losuji další.|r",
+    "en": "|cffcc99ff[events] watchdog: nothing has started for 4 rounds - rolling one.|r"
+  },
+  "109672d18585": {
+    "cs": "|cffcc99ffOdhalení mapy: ",
+    "en": "|cffcc99ffMap reveal: "
+  },
+  "11d9c4aa47fb": {
+    "cs": "(běží událost)",
+    "en": "(an event is running)"
+  },
+  "12af15c25b3b": {
+    "cs": "|cffbbbbff...po chvíli dodal: \"Jako bych tu nebyl.\"|r",
+    "en": "|cffbbbbff...and after a while added: \"As if I weren't here.\"|r"
+  },
+  "1362679e0ada": {
+    "cs": "|cffbbbbffPrší oheň. Opakuji - prší, ale prší oheň. Dnes večer bude mírné počasí, místy déšť infernálního ohně.|r",
+    "en": "|cffbbbbffIt's raining fire. I repeat - it's raining, but it rains fire. Tonight will be mild weather, with occasional rain of infernal fire.|r"
+  },
+  "195e0961575e": {
+    "cs": "    auto: ",
+    "en": "    auto: "
+  },
+  "1a1eb12da8e6": {
+    "cs": "Pán hrůzy",
+    "en": "Lord of Terror"
+  },
+  "1b0ac9d8190e": {
+    "cs": "|cffffcc00Karavana je obrána do dna a poklad se rozptýlil.|r",
+    "en": "|cffffcc00The caravan is stripped bare, and the treasure scatters.|r"
+  },
+  "1c4099e5b72d": {
+    "cs": "Outlandský portál",
+    "en": "Outland Portal"
+  },
+  "1d0d7b69a722": {
+    "cs": "|cffcc99ffVšechny události jsou pro auto/náhodu vypnuté.|r",
+    "en": "|cffcc99ffAll events are disabled for auto/random.|r"
+  },
+  "1efa4873c95f": {
+    "cs": " - asi za ",
+    "en": " - in about "
+  },
+  "1f99d33980d2": {
+    "cs": "|cffff6600UDÁLOST: V divočině stojí sama uzavřená svatyně a pod ní něco spí.|r",
+    "en": "|cffff6600EVENT: A sealed shrine stands alone in the wilds, and something sleeps beneath it.|r"
+  },
+  "25c37404a63e": {
+    "cs": "vytvořených jednotek ",
+    "en": "units spawned "
+  },
+  "26731defc426": {
+    "cs": "Náhodně",
+    "en": "Random"
+  },
+  "28d78c11b694": {
+    "cs": " za ",
+    "en": " in "
+  },
+  "2e562f77fc9b": {
+    "cs": "Nine-Mouths, prastará hydra",
+    "en": "Nine-Mouths, the Elder Hydra"
+  },
+  "2e81c7e2f150": {
+    "cs": "Toulavá příšera",
+    "en": "Roving Beast"
+  },
+  "2fabbdf7a01b": {
+    "cs": "|cffbbbbffV bouři jsou slyšet hlasy.|r",
+    "en": "|cffbbbbffThe storm has voices in it.|r"
+  },
+  "307815cc9678": {
+    "cs": "Tuskarr",
+    "en": "Tuskarr"
+  },
+  "34c573791b66": {
+    "cs": "|cffbbbbffStrašení slábne a mrtví se vracejí do mlhy.|r",
+    "en": "|cffbbbbffThe haunting fades, and the dead return to the mist.|r"
+  },
+  "3564993e7aa6": {
+    "cs": "ANO",
+    "en": "ON"
+  },
+  "357885fe4bb2": {
+    "cs": "Zpět",
+    "en": "Back"
+  },
+  "36ae800caec0": {
+    "cs": "Družina krvavých elfů",
+    "en": "Blood Elf warband"
+  },
+  "36f67b57267c": {
+    "cs": "Trpasličí družina",
+    "en": "Dwarven warband"
+  },
+  "3778ed2e8356": {
+    "cs": "Gobliní nájezd",
+    "en": "Goblin Raid"
+  },
+  "3b9bf9a1402c": {
+    "cs": "|cffcc99ffEvents tempo: normální (~2 min)|r",
+    "en": "|cffcc99ffEvents level: normal (~2 min)|r"
+  },
+  "3d30cfb7b6ed": {
+    "cs": " vítězí - jeho družina drží pole.",
+    "en": "'s warband holds the field."
+  },
+  "3e190834c60f": {
+    "cs": "|cffcc99ffStiskni F6 pro zobrazení menu Melee Events (jen pro čtení, dokud hostitel nesdílí ovládání).|r",
+    "en": "|cffcc99ffPress F6 to view the Melee Events menu (read-only until the host shares control).|r"
+  },
+  "3e6b51765f86": {
+    "cs": "|cffcc99ffMelee Events připraven. Jsi hostitel - otevři menu Události (tlačítkem nebo F6), nebo napiš -events help.|r",
+    "en": "|cffcc99ffMelee Events ready. You are the host - open the Events menu (button or F6), or type -events help.|r"
+  },
+  "43a985b94516": {
+    "cs": "|cffffff80Bojiště je poseto výstrojí družiny.|r",
+    "en": "|cffffff80The field is strewn with the warband's gear.|r"
+  },
+  "4747e1632c4d": {
+    "cs": "NE",
+    "en": "OFF"
+  },
+  "4967c6cfb327": {
+    "cs": "|cffffcc00Karavana je obrána do dna - poslední z pokladu dostává ",
+    "en": "|cffffcc00The caravan is stripped bare - the last of the treasure goes to "
+  },
+  "4a157c469269": {
+    "cs": "|cffcc99ffEvents při vyřazení: ",
+    "en": "|cffcc99ffEvents on elimination: "
+  },
+  "4b00ea397b4b": {
+    "cs": "    bestií ",
+    "en": "    beasts "
+  },
+  "4b4d8a228347": {
+    "cs": "|cffcc99ff[potyčka] svolávám|r",
+    "en": "|cffcc99ff[skirmish] raising|r"
+  },
+  "4cb23ee53332": {
+    "cs": "Události",
+    "en": "Events"
+  },
+  "4e4a19ef8cdc": {
+    "cs": "Trollí družina",
+    "en": "Troll warband"
+  },
+  "4eaf455426a7": {
+    "cs": "Spustit",
+    "en": "Start now"
+  },
+  "4f83ac463336": {
+    "cs": "|cff00ff00Brány samy slábnou a zavírají se.|r",
+    "en": "|cff00ff00The gates dim and shut of their own accord.|r"
+  },
+  "51ec192f70e4": {
+    "cs": "|cffcc99ffLog událostí zapsán jako EventsLog.txt - hledej ve složce Warcraft III nebo Documents\\Warcraft III\\CustomMapData|r",
+    "en": "|cffcc99ffEvents log written as EventsLog.txt - look in your Warcraft III folder or Documents\\Warcraft III\\CustomMapData|r"
+  },
+  "527aef4fe853": {
+    "cs": "Furbolg",
+    "en": "Furbolg"
+  },
+  "5300ce559459": {
+    "cs": "|cffcc99ffEvents tempo: pomalé (~3 min)|r",
+    "en": "|cffcc99ffEvents level: slow (~3 min)|r"
+  },
+  "55b7ede9126c": {
+    "cs": "|cffcc99ffEvents auto ZAP (normální)|r",
+    "en": "|cffcc99ffEvents auto ON (normal)|r"
+  },
+  "56c1404a938f": {
+    "cs": "|cffffff80Družinám dojde odvaha a rozprchnou se do divočiny.|r",
+    "en": "|cffffff80The warbands lose their nerve and scatter into the wilds.|r"
+  },
+  "5b7e6fd16dbd": {
+    "cs": "|cffcc99ffUdálosti: ručně|r",
+    "en": "|cffcc99ffEvents: manual|r"
+  },
+  "5dd0ad8132cc": {
+    "cs": "|cff88ff88UDÁLOST: Divočina se bouří - přichází velká zvěř.|r",
+    "en": "|cff88ff88EVENT: The wilds stir - big game wanders in.|r"
+  },
+  "62f0126a4c28": {
+    "cs": "Matka plodů",
+    "en": "the Mother of Broods"
+  },
+  "633a125cee67": {
+    "cs": "Všichni",
+    "en": "Anyone"
+  },
+  "657e777a3da3": {
+    "cs": "|cffffff80UDÁLOST: V divočině se střetávají družiny.|r",
+    "en": "|cffffff80EVENT: Warbands clash in the wilds.|r"
+  },
+  "664f89cb7d61": {
+    "cs": "další: ",
+    "en": "next: "
+  },
+  "6907a86290a9": {
+    "cs": "Síla: ",
+    "en": "Strength: "
+  },
+  "69298ff48ca1": {
+    "cs": "|cff44ff44--- vyhrál jsi ---|r",
+    "en": "|cff44ff44--- you won ---|r"
+  },
+  "6966c30d7b13": {
+    "cs": "Bouře murloků",
+    "en": "Murloc Storm"
+  },
+  "6d82c4eb0c6c": {
+    "cs": "|cffcc99ffEvents auto VYP - jen ručně|r",
+    "en": "|cffcc99ffEvents auto OFF - manual only|r"
+  },
+  "6da0af1876b3": {
+    "cs": " začíná (busy ",
+    "en": " starts (busy "
+  },
+  "70a208930edb": {
+    "cs": "|cffbbbbffMoře přichází.|r",
+    "en": "|cffbbbbffThe sea is coming.|r"
+  },
+  "70bf001e0041": {
+    "cs": "|cff00ff00Bouře se vyčerpá a přejde.|r",
+    "en": "|cff00ff00The storm spends itself and passes.|r"
+  },
+  "73c571b7907a": {
+    "cs": "|cffbbbbffUDÁLOST: Touto zemí bloudí neviditelní duchové a touží po rukou, které pracují.|r",
+    "en": "|cffbbbbffEVENT: Invisible ghosts roam these lands, and they covet the hands that labour.|r"
+  },
+  "7469f64fb9f9": {
+    "cs": "Uplynuto ",
+    "en": "Elapsed "
+  },
+  "748c7e9f949d": {
+    "cs": "|cffff4444--- byl jsi poražen ---|r",
+    "en": "|cffff4444--- you were defeated ---|r"
+  },
+  "74bde82d164d": {
+    "cs": "|cffffb040UDÁLOST: Goblini cítí zlato - nájezd dopadá na ",
+    "en": "|cffffb040EVENT: Goblins smell gold - a raid falls on "
+  },
+  "771bd90492fb": {
+    "cs": "Zavřít",
+    "en": "Close"
+  },
+  "798df68e2a4e": {
+    "cs": "|cffaaffaaNebe se vyjasňuje a moře si bere zpět, co půjčilo.|r",
+    "en": "|cffaaffaaThe sky is clear, and the sea takes back what it lent.|r"
+  },
+  "7a1d96e68ed2": {
+    "cs": "|cffff4040UDÁLOST: Outland se otevírá - v srdci světa stojí tři brány démonů.|r",
+    "en": "|cffff4040EVENT: The Outland reopens - three demon gates stand open at the world's heart.|r"
+  },
+  "7b310c25dbf3": {
+    "cs": "|cffbbbbffUDÁLOST: Přichází bouře.|r",
+    "en": "|cffbbbbffEVENT: A storm is coming.|r"
+  },
+  "7d56ea7516f9": {
+    "cs": "Inferno",
+    "en": "Inferno"
+  },
+  "7ddccc1e7fe3": {
+    "cs": "|cffcc99ffJen pro čtení - Melee Events smí ovládat jen hostitel (hostitel: -events host pro sdílení).|r",
+    "en": "|cffcc99ffRead-only - only the host can control Melee Events (host: -events host to share).|r"
+  },
+  "7eac09b312b5": {
+    "cs": "|cff88ff88Velká bestie padla - a odměna stojí za to.|r",
+    "en": "|cff88ff88A great beast is brought down - a bounty worth the trouble.|r"
+  },
+  "7eba710b8685": {
+    "cs": "|cffbbbbffBouře se láme a nebe splácí svůj dluh.|r",
+    "en": "|cffbbbbffThe storm breaks, and the sky pays its debt.|r"
+  },
+  "7fff38fdba41": {
+    "cs": "|cff00ffffUDÁLOST: Dračí hnízdo leží nehlídané a vejce odpočívá nevyzvednuté.|r",
+    "en": "|cff00ffffEVENT: A dragon roost lies unguarded, and an egg rests unclaimed.|r"
+  },
+  "81037c545946": {
+    "cs": "|cffaaaaaaObě družiny jsou zničeny a bojiště zůstalo havranům.|r",
+    "en": "|cffaaaaaaBoth warbands are spent, and the field is left to the crows.|r"
+  },
+  "85709f0b0ba0": {
+    "cs": " min    událostí ",
+    "en": " min    events fired "
+  },
+  "85c80b432d61": {
+    "cs": "|cffcc99ff[events] družiny nenajdou místo pro střet - přeskakuji.|r",
+    "en": "|cffcc99ff[events] the warbands find no ground to meet on - skipping.|r"
+  },
+  "8a0b33147c46": {
+    "cs": "táborů ",
+    "en": "camps "
+  },
+  "8b86d5444c3f": {
+    "cs": "|cffffff80",
+    "en": "|cffffff80"
+  },
+  "8c5cca57a53e": {
+    "cs": "|cffbbbbffPřišel neviditelný duch, co není slyšet...|r",
+    "en": "|cffbbbbffAn invisible ghost, who cannot be heard, arrived...|r"
+  },
+  "8d33d001f881": {
+    "cs": "Draenei",
+    "en": "Draenei"
+  },
+  "8efafe5ba122": {
+    "cs": "|cffbbbbff...a řekl: \"Nenechte se rušit.\"|r",
+    "en": "|cffbbbbff...and said: \"Don't mind me.\"|r"
+  },
+  "9071e6be1794": {
+    "cs": "|cff00ffffDrak padá a jeho poklad se vysypává.|r",
+    "en": "|cff00ffffThe dragon falls, and its hoard spills out.|r"
+  },
+  "90fcc191dd5d": {
+    "cs": " bude dnes pít na počest ",
+    "en": " will drink to "
+  },
+  "95228548dd58": {
+    "cs": "Stop",
+    "en": "Stop"
+  },
+  "96b49598d688": {
+    "cs": "|cffcc99ffMelee Events: aktivní zdroje zastaveny|r",
+    "en": "|cffcc99ffMelee Events: active spawners stopped|r"
+  },
+  "97ec736db31a": {
+    "cs": "Družina nočních elfů",
+    "en": "Night Elf warband"
+  },
+  "9806fe2b446d": {
+    "cs": "Tábor pocestných",
+    "en": "Wanderers' Camp"
+  },
+  "99db6c757014": {
+    "cs": "Starý Stříbroparoh",
+    "en": "Old Silverhorn"
+  },
+  "9a57dc5ac945": {
+    "cs": "Zatočit",
+    "en": "Roll now"
+  },
+  "9bcbfd42882c": {
+    "cs": "|cffff0000Svatyně puká a to, co pod ní spalo, se budí hladové.|r",
+    "en": "|cffff0000The shrine splits, and what slept beneath it wakes hungry.|r"
+  },
+  "9d28cc1425bd": {
+    "cs": "--- Melee Events statistiky ---",
+    "en": "--- Melee Events stats ---"
+  },
+  "a0044759a715": {
+    "cs": "|cffffff80",
+    "en": "|cffffff80The "
+  },
+  "a064d89e8562": {
+    "cs": "|cffff8000Pán hrůzy je zabit - dva poklady a váček svitků dostává ",
+    "en": "|cffff8000The Lord of Terror is slain - two treasures and a satchel of tomes go to "
+  },
+  "a33defc7d346": {
+    "cs": "Pád: ANO",
+    "en": "Elim: ON"
+  },
+  "a3536fe8d806": {
+    "cs": "|cffffcc00Probíhá událost...|r",
+    "en": "|cffffcc00An event is running...|r"
+  },
+  "a56fc6b7c988": {
+    "cs": "Odhal: ANO",
+    "en": "Reveal: ON"
+  },
+  "a6260159bbfb": {
+    "cs": "|cffffcc00UDÁLOST: Po zemi se rozložily tábory pocestných - každý střeží svůj dar.|r",
+    "en": "|cffffcc00EVENT: Camps of wanderers have settled across the land - each keeps its own gift.|r"
+  },
+  "a6682cc140b5": {
+    "cs": "Auto/Náhoda: ",
+    "en": "Auto/Random: "
+  },
+  "a8cb9e35e054": {
+    "cs": "Log: Debug",
+    "en": "Log: Debug"
+  },
+  "ab38d8196560": {
+    "cs": "Probuzení démonů",
+    "en": "Demon Awakening"
+  },
+  "acd4c6e54026": {
+    "cs": "|cffff4444Jedna moc padla a země odpovídá.|r",
+    "en": "|cffff4444A power has fallen, and the land answers.|r"
+  },
+  "ade814bde2aa": {
+    "cs": "|cffaaffaaBouře se zlomila a v srdci světa po sobě něco nechala.|r",
+    "en": "|cffaaffaaThe storm breaks, and leaves something behind at the centre of the world.|r"
+  },
+  "afbd6859eea0": {
+    "cs": "Pandaren",
+    "en": "Pandaren"
+  },
+  "afe3604755d3": {
+    "cs": "Starý Gnarlfur",
+    "en": "Old Gnarlfur"
+  },
+  "b09260ce1960": {
+    "cs": "Gorehoof, prastarý mamut",
+    "en": "Gorehoof, the Elder Mammoth"
+  },
+  "b2f224fbe94a": {
+    "cs": "Auto VYP",
+    "en": "Auto OFF"
+  },
+  "b3f75dbd6c96": {
+    "cs": "    v osudí ",
+    "en": "    bag "
+  },
+  "b45b571e9623": {
+    "cs": "|cffcc99ffEvents spouští: ",
+    "en": "|cffcc99ffEvents triggers: "
+  },
+  "b667906fa40c": {
+    "cs": " (napiš -events dump pro zápis do souboru)",
+    "en": " (type -events dump to write it to a file)"
+  },
+  "ba5c13951262": {
+    "cs": "Událost",
+    "en": "Event"
+  },
+  "ba661d481dc6": {
+    "cs": "|cffcc99ffMelee Events: -events (náhodně) | -events inferno/caravan/brew/awaken/dragon/diablo/skirmish/ghosts/beast/storm/goblin | -events auto | -events on/off | -events host | -events elim | -events lang | -events stats/dump | F6 = otevřít menu|r",
+    "en": "|cffcc99ffMelee Events: -events (random) | -events inferno/caravan/brew/awaken/dragon/diablo/skirmish/ghosts/beast/storm/goblin | -events auto | -events on/off | -events host | -events elim | -events lang | -events stop | -events stats/dump | F6 = open menu|r"
+  },
+  "bca9aa96faa1": {
+    "cs": "|cffcc99ffEvents tempo: rychlé (~90 s)|r",
+    "en": "|cffcc99ffEvents level: fast (~90s)|r"
+  },
+  "c0e8cd9cded1": {
+    "cs": "s.",
+    "en": "s."
+  },
+  "c2aeff0901c8": {
+    "cs": "Stormshell, hromový ještěr",
+    "en": "Stormshell, the Thunder Lizard"
+  },
+  "c52544614845": {
+    "cs": "Jen host",
+    "en": "Host only"
+  },
+  "c5c636b9b89d": {
+    "cs": "|cffcc99ffDalší událost: žádná|r",
+    "en": "|cffcc99ffNext event: none|r"
+  },
+  "c6d77be131f2": {
+    "cs": "|cff00ff00Brány jsou zavřené a Outland je opět uzavřen.|r",
+    "en": "|cff00ff00The gates are closed, and the Outland is shut once more.|r"
+  },
+  "c9cfed5e147c": {
+    "cs": "Prokleté duše",
+    "en": "Haunted Souls"
+  },
+  "c9d080e297e4": {
+    "cs": "|cff00ffffVejce je odcizeno - a jeho matka se probouzí a útočí na všechno, co se hne.|r",
+    "en": "|cff00ffffThe egg is claimed - and its mother wakes, raging at anything that moves.|r"
+  },
+  "ca6ab95138ce": {
+    "cs": "|cffcc99ffDalší událost: ",
+    "en": "|cffcc99ffNext event: "
+  },
+  "cbe670cc99dc": {
+    "cs": "|cffcc99ffEvents log: ",
+    "en": "|cffcc99ffEvents log: "
+  },
+  "cd34827e6c7c": {
+    "cs": "Frostfang",
+    "en": "Frostfang"
+  },
+  "d003ec71be0d": {
+    "cs": "|cffffcc00Soumarská mulice padla a její náklad se vysypal.|r",
+    "en": "|cffffcc00A pack mule is cut down, and its cargo spills.|r"
+  },
+  "d3884e5c92ca": {
+    "cs": "|cffff4040Brána padá a něco z ní vypadává.|r",
+    "en": "|cffff4040A gate falls, and something clatters out of it.|r"
+  },
+  "d8cca08fce0c": {
+    "cs": "Odhal: NE",
+    "en": "Reveal: OFF"
+  },
+  "da7328a6e5c7": {
+    "cs": "|cffff8000Pán hrůzy je zabit a vysypou se dva poklady a několik svitků.|r",
+    "en": "|cffff8000The Lord of Terror is slain, and two treasures and some tomes spill out.|r"
+  },
+  "da8ba725cfea": {
+    "cs": "|cffff6600Svatyně je rozbita a to, co skrývala, je tvoje.|r",
+    "en": "|cffff6600The shrine is shattered, and what it hoarded is yours.|r"
+  },
+  "de645e45704e": {
+    "cs": "|cffcc99ff[tábory] rozmisťuji|r",
+    "en": "|cffcc99ff[camps] placing|r"
+  },
+  "dfc156880305": {
+    "cs": " padl v bitvě.",
+    "en": " fell in battle."
+  },
+  "dfd8c4dc502b": {
+    "cs": "Potyčka",
+    "en": "Skirmish"
+  },
+  "e22d3ce537da": {
+    "cs": "Velký kodo",
+    "en": "the Great Kodo"
+  },
+  "e5698da0a088": {
+    "cs": "Log: Normál",
+    "en": "Log: Normal"
+  },
+  "eb776d380b3e": {
+    "cs": "soumarská mulice",
+    "en": "pack mule"
+  },
+  "edbf5094f559": {
+    "cs": "|cffffcc00Probíhá: ",
+    "en": "|cffffcc00Running: "
+  },
+  "eeeb1335937c": {
+    "cs": "Moonfeather, velký Medvýr",
+    "en": "Moonfeather, the Great Owlbeast"
+  },
+  "f273028e2447": {
+    "cs": "|cffcc99ffMelee Events připraven - otevři menu Události (tlačítkem nebo F6), nebo napiš -events help.|r",
+    "en": "|cffcc99ffMelee Events ready - open the Events menu (button or F6), or type -events help.|r"
+  },
+  "f2a00d3d4e6b": {
+    "cs": "!",
+    "en": "'s name tonight!"
+  },
+  "f2ae3ecd61ff": {
+    "cs": " min.",
+    "en": " min."
+  },
+  "f33d880edf74": {
+    "cs": "Prastará bestie",
+    "en": "the Elder Beast"
+  },
+  "f4766f344420": {
+    "cs": "Pád: NE",
+    "en": "Elim: OFF"
+  },
+  "f4f65f0f0e60": {
+    "cs": "Náčelník Ulo z Tuskarrů",
+    "en": "Chieftain Ulo of the Tuskarr"
+  },
+  "f4ffafbba6eb": {
+    "cs": "|cffcc99ff[tábory] rozmístěny|r",
+    "en": "|cffcc99ff[camps] placed|r"
+  },
+  "f59aebe80f87": {
+    "cs": " vítězí - jeho družina drží pole, ale ",
+    "en": "'s warband holds the field, but "
+  },
+  "f5e9bdf1acb1": {
+    "cs": "|cffffcc00Karavana dosáhla vzdálené cesty a mizí z krajiny.|r",
+    "en": "|cffffcc00The caravan reaches the far road and passes out of the land.|r"
+  },
+  "f62c5be9f647": {
+    "cs": " správce",
+    "en": " warden"
+  },
+  "f6b597c68bd6": {
+    "cs": "Družina nemrtvých",
+    "en": "Undead warband"
+  },
+  "f898b4bf527f": {
+    "cs": "|cffcc99ff[events] událost ",
+    "en": "|cffcc99ff[events] event "
+  },
+  "fb8795c73f8d": {
+    "cs": "Statistiky",
+    "en": "Stats"
+  },
+  "fbb27178386b": {
+    "cs": "|cffffcc00UDÁLOST: Zemí prochází kupecká karavana, její zboží pod ochranou žoldnéřů.|r",
+    "en": "|cffffcc00EVENT: A merchant caravan crosses the land, its goods under mercenary guard.|r"
+  },
+  "fcaa89b12cf9": {
+    "cs": "Log: VYP",
+    "en": "Log: OFF"
+  },
+  "fdeb07dded81": {
+    "cs": "|cffcc99ffJazyk: čeština|r",
+    "en": "|cffcc99ffLanguage: English|r"
+  },
+  "fe814bf33774": {
+    "cs": "Skarn, magnataur",
+    "en": "Skarn, the Magnataur"
+  },
+  "ff84d2d79c2f": {
+    "cs": "|cffff4040Brány vyvrhují další vrh (vlna ",
+    "en": "|cffff4040The gates belch forth another brood (wave "
+  }
+}

@@ -1,0 +1,9 @@
+# key	base map (relative to its root)	out name	root
+# root is LADDER (Blizzard ladder maps), CUSTOM (original third-party maps),
+# or ABS (path used verbatim).
+echo	Season1/(2)EchoIsles.w3x	(2)MeleeEvents_EchoIsles	LADDER
+lost	Season9/(4)LostTemple_LV.w3x	(4)MeleeEvents_LostTemple	LADDER
+gnoll	Season9/(6)GnollWood.w3x	(6)MeleeEvents_GnollWood	LADDER
+battleground	Season9/(8)Battleground_LV.w3x	(8)MeleeEvents_Battleground	LADDER
+rag	(12)RagnaroK-387.w3x	(12)MeleeEvents_RagnaroK	CUSTOM
+broken	(24)BrokenCity.w3x	(24)MeleeEvents_BrokenCity	CUSTOM

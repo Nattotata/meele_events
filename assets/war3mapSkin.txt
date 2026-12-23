@@ -1,0 +1,8 @@
+[CustomSkin]
+MasterFont=czech.ttf
+MasterFontBold=czech.ttf
+MessageFont=czech.ttf
+ChatFont=czech.ttf
+EscMenuTextFont=czech.ttf
+InfoPanelTextFont=czech.ttf
+TextTagFont=czech.ttf
